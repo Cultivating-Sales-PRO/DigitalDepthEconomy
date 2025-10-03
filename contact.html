@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Digital Depth Economy™</title>
+  <meta name="description" content="Contact the Digital Depth Economy research initiative. Partnership inquiries and research participation applications.">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.ico">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <style>
+    /* Contact Form Specific Styles */
+    .contact-form {
+      background-color: white;
+      border-radius: var(--border-radius-md);
+      padding: var(--spacing-lg);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    
+    .form-group {
+      margin-bottom: var(--spacing-md);
+    }
+    
+    .form-label {
+      display: block;
+      margin-bottom: var(--spacing-xs);
+      font-weight: 600;
+    }
+    
+    .form-control {
+      width: 100%;
+      padding: 0.75rem;
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius-sm);
+      font-family: var(--body-font);
+      font-size: 1rem;
+      transition: border-color var(--transition-fast);
+    }
+    
+    .form-control:focus {
+      outline: none;
+      border-color: var(--secondary-color);
+      box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+    }
+    
+    .form-control.error {
+      border-color: var(--warning);
+    }
+    
+    .error-message {
+      color: var(--warning);
+      font-size: 0.9rem;
+      margin-top: var(--spacing-xs);
+    }
+    
+    textarea.form-control {
+      min-height: 150px;
+      resize: vertical;
+    }
+    
+    .form-check {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: var(--spacing-sm);
+    }
+    
+    .form-check-input {
+      margin-right: var(--spacing-sm);
+      margin-top: 0.25rem;
+    }
+    
+    .form-tabs {
+      display: flex;
+      margin-bottom: var(--spacing-lg);
+      border-bottom: 1px solid var(--border-color);
+    }
+    
+    .form-tab {
+      padding: var(--spacing-sm) var(--spacing-lg);
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      font-weight: 600;
+      transition: all var(--transition-fast);
+    }
+    
+    .form-tab.active {
+      border-bottom-color: var(--secondary-color);
+      color: var(--secondary-color);
+    }
+    
+    .form-content {
+      display: none;
+    }
+    
+    .form-content.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip to content link for accessibility -->
+  <a href="#main" class="skip-link">Skip to content</a>
+  
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo"><img src="images/DDELogowhitebackground.png" alt="Digital Depth Economy Logo"></a>
+      
+      <nav>
+        <ul class="nav-menu">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="research-partnerships.html" class="nav-link">Research Partnerships</a></li>
+          <li class="nav-item"><a href="digital-mismatch-research.html" class="nav-link">Digital Mismatch</a></li>
+          <li class="nav-item"><a href="research-community.html" class="nav-link">Research Community</a></li>
+          <li class="nav-item"><a href="about-the-research.html" class="nav-link">About the Research</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+        
+        <button class="mobile-nav-toggle">
+          <i class="fas fa-bars"></i>
+          <span class="sr-only">Menu</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  
+  <!-- Main Content -->
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" style="padding: 7rem 0 4rem;">
+      <div class="container">
+        <div class="hero-content">
+          <span class="research-badge">Contact</span>
+          <h1 class="hero-title">Get in Touch</h1>
+          <p class="hero-subtitle">Partnership inquiries and research participation applications</p>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Contact Form Section -->
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-2">
+          <div>
+            <h2>Contact the Research Initiative</h2>
+            <p>Thank you for your interest in the Digital Depth Economy™ research initiative. Please select the appropriate form based on your interest:</p>
+            
+            <div class="form-tabs">
+              <div class="form-tab active" data-target="professional-form">Professional Partners</div>
+              <div class="form-tab" data-target="participant-form">Research Participants</div>
+            </div>
+            
+            <div class="contact-form">
+              <!-- Professional Partners Form -->
+              <div class="form-content active" id="professional-form">
+                <form action="#" method="POST" id="professional-contact-form">
+                  <div class="form-group">
+                    <label for="pro-name" class="form-label">Name *</label>
+                    <input type="text" id="pro-name" name="name" class="form-control" required>
+                  </div>
+                  
+                  <div class="form-group">
+                    <label for="pro-email" class="form-label">Email *</label>
+                    <input type="email" id="pro-email" name="email" class="form-control" required>
+                  </div>
+                  
+                  <div class="form-group">
+                    <label for="pro-organization" class="form-label">Organization/Institution</label>
+                    <input type="text" id="pro-organization" name="organization" class="form-control">
+                  </div>
+                  
+                  <div class="form-group">
+                    <label for="pro-role" class="form-label">Professional Role *</label>
+                    <select id="pro-role" name="role" class="form-control" required>
+                      <option value="">Select your role</option>
+                      <option value="Academic Researcher">Academic Researcher</option>
+                      <option value="Therapist">Therapist</option>
+                      <option value="Coach">Coach</option>
+                      <option value="Consultant">Consultant</option>
+                      <option value="Other">Other (please specify)</option>
+                    </select>
+                  </div>
+                  
+                  <div class="form-group" id="pro-role-other-group" style="display: none;">
+                    <label for="pro-role-other" class="form-label">Please specify your role</label>
+                    <input type="text" id="pro-role-other" name="role_other" class="form-control">
+                  </div>
+                  
+                  <div class="form-group">
+                    <label for="pro-interest" class="form-label">Area of Interest *</label>
+                    <select id="pro-interest" name="interest" class="form-control" required>
+                      <option value="">Select your interest</option>
+                      <option value="Academic Collaboration">Academic Collaboration</option>
+                      <option value="Focus Group Facilitation">Focus Group Facilitation</option>
+                      <option value="Professional Development">Professional Development</option>
+                      <option value="Clinical Validation">Clinical Validation</option>
+                      <option value="Professional Review Panel">Professional Review Panel</option>
+                      <option value="Other">Other (please specify)</option>
+                    </select>
+                  </div>
+                  
+                  <div class="form-group" id="pro-interest-other-group" style="display: none;">
+                    <label for="pro-interest-other" class="form-label">Please specify your interest</label>
+                    <input type="text" id="pro-interest-other" name="interest_other" class="form-control">
+                  </div>
+                  
+                  <div class="form-group">
+                    <label for="pro-message" class="form-label">Message *</label>
+                    <textarea id="pro-message" name="message" class="form-control" required></textarea>
+                  </div>
+                  
+                  <div class="form-group">
+                    <div class="form-check">
+                      <input type="checkbox" id="pro-consent" name="consent" class="form-check-input" required>
+                      <label for="pro-consent" class="form-check-label">I consent to the storage and processing of my data for the purpose of responding to my inquiry. I understand that no data will be shared with third parties. *</label>
+                    </div>
+                  </div>
+                  
+                  <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+                </form>
+              </div>
+              
+              <!-- Research Participants Form -->
+              <div class="form-content" id="participant-form">
+                <form action="#" method="POST" id="participant-contact-form">
+                  <div class="form-group">
+                    <label for="part-name" class="form-label">Name *</label>
+                    <input type="text" id="part-name" name="name" class="form-control" required>
+                  </div>
+                  
+                  <div class="form-group">
+                    <label for="part-email" class="form-label">Email *</label>
+                    <input type="email" id="part-email" name="email" class="form-control" required>
+                  </div>
+                  
+                  <div class="form-group">
+                    <label for="part-interest" class="form-label">Area of Interest *</label>
+                    <select id="part-interest" name="interest" class="form-control" required>
+                      <option value="">Select your interest</option>
+                      <option value="Digital Experience Survey">Digital Experience Survey</option>
+                      <option value="Cognitive Processing Study">Cognitive Processing Study</option>
+                      <option value="Framework Beta Testing">Framework Beta Testing</option>
+                      <option value="Research Community">Research Community</option>
+                      <option value="Other">Other (please specify)</option>
+                    </select>
+                  </div>
+                  
+                  <div class="form-group" id="part-interest-other-group" style="display: none;">
+                    <label for="part-interest-other" class="form-label">Please specify your interest</label>
+                    <input type="text" id="part-interest-other" name="interest_other" class="form-control">
+                  </div>
+                  
+                  <div class="form-group">
+                    <label for="part-experience" class="form-label">Briefly describe your experience with digital business challenges *</label>
+                    <textarea id="part-experience" name="experience" class="form-control" required></textarea>
+                  </div>
+                  
+                  <div class="form-group">
+                    <label for="part-message" class="form-label">Additional Information</label>
+                    <textarea id="part-message" name="message" class="form-control"></textarea>
+                  </div>
+                  
+                  <div class="form-group">
+                    <div class="form-check">
+                      <input type="checkbox" id="part-consent" name="consent" class="form-check-input" required>
+                      <label for="part-consent" class="form-check-label">I consent to the storage and processing of my data for the purpose of responding to my inquiry. I understand that no data will be shared with third parties. *</label>
+                    </div>
+                  </div>
+                  
+                  <button type="submit" class="btn btn-primary">Submit Application</button>
+                </form>
+              </div>
+            </div>
+          </div>
+          
+          <div>
+            <div class="research-card">
+              <h3 class="research-card-title">Contact Information</h3>
+              <div class="research-card-content">
+                <p><strong>Email:</strong> <a href="mailto:research@digitaldeptheconomy.com">research@digitaldeptheconomy.com</a></p>
+                <p>Please allow 2-3 business days for a response to your inquiry.</p>
+              </div>
+            </div>
+            
+            <div class="research-card mt-4">
+              <h3 class="research-card-title">Research Status</h3>
+              <p class="research-card-subtitle">Pre-Validation Phase</p>
+              <div class="research-card-content">
+                <p>The Digital Depth Economy™ research initiative is currently in the pre-validation phase. We are actively seeking both professional partners and research participants to help advance our understanding of the Digital Mismatch phenomenon.</p>
+                <p>All participation is voluntary and subject to our research ethics guidelines.</p>
+              </div>
+              <div class="research-card-footer">
+                <span class="research-phase">Pre-Validation Research</span>
+                <a href="about-the-research.html">Learn More About the Research →</a>
+              </div>
+            </div>
+            
+            <div class="research-card mt-4">
+              <h3 class="research-card-title">Privacy Commitment</h3>
+              <div class="research-card-content">
+                <p>We are committed to protecting your privacy and handling your data with care:</p>
+                <ul style="list-style-type: disc; padding-left: 20px; margin: 20px 0;">
+                  <li>Your contact information is used only to respond to your inquiry</li>
+                  <li>No data is shared with third parties</li>
+                  <li>Research participation is always voluntary and based on informed consent</li>
+                  <li>You can request deletion of your data at any time</li>
+                </ul>
+                <p>For more information, please see our <a href="privacy.html">Privacy Policy</a>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-container">
+        <div>
+          <div class="footer-logo"><img src="images/DDELogowhitebackground.png" alt="Digital Depth Economy Logo"></div>
+          <p>Researching the intersection of personality psychology and digital business mental health.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Research</h4>
+          <ul>
+            <li><a href="research-partnerships.html">Partnership Opportunities</a></li>
+            <li><a href="digital-mismatch-research.html">Digital Mismatch</a></li>
+            <li><a href="research-community.html">Research Community</a></li>
+            <li><a href="about-the-research.html">About the Research</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="cookies.html">Cookie Policy</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="mailto:research@digitaldeptheconomy.com">research@digitaldeptheconomy.com</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>© 2025 Digital Depth Economy™. All rights reserved. | This is a research initiative in pre-validation phase.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Back to top button -->
+  <a href="#" class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+    <span class="sr-only">Back to top</span>
+  </a>
+  
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+  
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Form tabs functionality
+      const formTabs = document.querySelectorAll('.form-tab');
+      const formContents = document.querySelectorAll('.form-content');
+      
+      formTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const target = tab.dataset.target;
+          
+          // Update active tab
+          formTabs.forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+          
+          // Show target content
+          formContents.forEach(content => {
+            content.classList.remove('active');
+            if (content.id === target) {
+              content.classList.add('active');
+            }
+          });
+        });
+      });
+      
+      // Show/hide "Other" fields based on selection
+      document.getElementById('pro-role').addEventListener('change', function() {
+        const otherGroup = document.getElementById('pro-role-other-group');
+        if (this.value === 'Other') {
+          otherGroup.style.display = 'block';
+          document.getElementById('pro-role-other').setAttribute('required', 'required');
+        } else {
+          otherGroup.style.display = 'none';
+          document.getElementById('pro-role-other').removeAttribute('required');
+        }
+      });
+      
+      document.getElementById('pro-interest').addEventListener('change', function() {
+        const otherGroup = document.getElementById('pro-interest-other-group');
+        if (this.value === 'Other') {
+          otherGroup.style.display = 'block';
+          document.getElementById('pro-interest-other').setAttribute('required', 'required');
+        } else {
+          otherGroup.style.display = 'none';
+          document.getElementById('pro-interest-other').removeAttribute('required');
+        }
+      });
+      
+      document.getElementById('part-interest').addEventListener('change', function() {
+        const otherGroup = document.getElementById('part-interest-other-group');
+        if (this.value === 'Other') {
+          otherGroup.style.display = 'block';
+          document.getElementById('part-interest-other').setAttribute('required', 'required');
+        } else {
+          otherGroup.style.display = 'none';
+          document.getElementById('part-interest-other').removeAttribute('required');
+        }
+      });
+      
+      // Form submission handling (for demo purposes)
+      const professionalForm = document.getElementById('professional-contact-form');
+      const participantForm = document.getElementById('participant-contact-form');
+      
+      professionalForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Thank you for your inquiry. We will respond within 2-3 business days.');
+        professionalForm.reset();
+      });
+      
+      participantForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Thank you for your interest in participating in our research. We will be in touch shortly.');
+        participantForm.reset();
+      });
+    });
+  </script>
+</body>
+</html>
